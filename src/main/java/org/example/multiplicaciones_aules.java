@@ -9,7 +9,7 @@ public class multiplicaciones_aules {
 
         Scanner teclado = new Scanner(System.in);
 
-        System.out.println("INTRODUCE UN NUMERO");
+            System.out.println("INTRODUCE UN NUMERO");
         int numero = teclado.nextInt();
 
         System.out.println("INTRODUCE OTRO NUMERO");
